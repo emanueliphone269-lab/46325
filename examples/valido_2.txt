@@ -1,0 +1,5 @@
+do {
+    puts("Iniciando sistema");
+    puts("Procesando datos");
+    break;
+} while (0);
